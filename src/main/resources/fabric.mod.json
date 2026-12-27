@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "taxes",
+	"version": "${version}",
+	"name": "Taxes",
+	"description": "Sleep. Get taxed. Pay up or meet the IRS Wither.",
+	"authors": [
+		"Taxes"
+	],
+	"license": "MIT",
+	"icon": "assets/taxes/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.taxes.TaxesMod"
+		],
+		"client": [
+			"com.taxes.client.TaxesClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

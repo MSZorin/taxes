@@ -1,0 +1,7 @@
+{
+  "death.attack.irs": "%1$s was audited to death by %2$s",
+  "death.attack.irs.item": "%1$s was audited to death by %2$s using %3$s",
+  "death.attack.irs.player": "%1$s was audited to death while fighting %2$s",
+  "entity.taxes.irs_wither": "IRS Wither",
+  "key.taxes.config": "Open Taxes Config"
+}
